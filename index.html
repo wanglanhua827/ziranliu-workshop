@@ -70,6 +70,22 @@ h1 .em{color:var(--ember);font-style:normal}
 .corner-tl,.corner-br{position:absolute;width:40px;height:40px;z-index:3}
 .corner-tl{top:24px;left:24px;border-top:2px solid var(--ember);border-left:2px solid var(--ember)}
 .corner-br{bottom:24px;right:24px;border-bottom:2px solid var(--amber);border-right:2px solid var(--amber)}
+
+/* 手机端自适应：让海报在手机上完整显示 */
+@media (max-width: 750px) {
+  body {
+    display: block;
+    padding: 0;
+    min-height: auto;
+  }
+  .poster {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    box-shadow: none;
+    border-radius: 0;
+  }
+}
 </style>
 </head>
 <body>
