@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新中式养生个体实战营</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,400..700&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#211b14;--ink-2:#3a3027;--ink-3:#5a4e40;--paper:#f5efe3;--paper-dim:rgba(33,27,20,.68);--paper-faint:rgba(33,27,20,.38);--ember:#e6480f;--ember-soft:#ff7a4d;--amber:#bd7d16;--line:rgba(33,27,20,.12);--line-soft:rgba(33,27,20,.06);--mono:"JetBrains Mono",ui-monospace,monospace;--serif:"Noto Serif SC","Fraunces",serif;--sans:"Noto Sans SC",system-ui,sans-serif;--frau:"Fraunces",serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#e8e2d6;display:flex;justify-content:center;align-items:center;min-height:100vh;padding:24px;font-family:var(--sans)}
+.poster{width:750px;height:1334px;background:var(--paper);color:var(--ink);position:relative;overflow:hidden;box-shadow:0 8px 40px rgba(0,0,0,.18)}
+.poster::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.9'/%3E%3C/svg%3E");opacity:.04;mix-blend-mode:overlay}
+.poster::after{content:"";position:absolute;top:-15%;right:-8%;width:70%;height:50%;z-index:0;pointer-events:none;background:radial-gradient(ellipse at center,rgba(230,72,15,.07),transparent 62%);filter:blur(60px);opacity:.8}
+.poster-inner{position:relative;z-index:2;padding:48px 44px;height:100%;display:flex;flex-direction:column}
+.top-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.kicker{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ember);font-weight:500}
+.brand{font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.04em;display:flex;align-items:center;gap:7px}
+.brand .dot{width:6px;height:6px;background:var(--ember);border-radius:50%;box-shadow:0 0 10px var(--ember)}
+.tagline{font-family:var(--mono);font-size:13px;color:var(--paper-dim);margin-bottom:12px;display:inline-flex;align-items:center;gap:8px}
+.tagline .prompt{color:var(--ember);font-weight:700}
+.hero{margin-bottom:28px}
+.hero-label{font-family:var(--mono);font-size:12px;color:var(--amber);letter-spacing:.15em;text-transform:uppercase;margin-bottom:14px}
+h1{font-family:var(--serif);font-weight:900;font-size:52px;line-height:1.12;letter-spacing:-.01em;margin-bottom:16px}
+h1 .em{color:var(--ember);font-style:normal}
+.subtitle{font-size:17px;color:var(--ink-2);line-height:1.85;max-width:30em}
+.subtitle .hl{color:var(--ember);font-weight:500}
+.divider{width:100%;height:1px;background:linear-gradient(90deg,var(--ember),var(--amber),transparent);margin:0 0 28px;opacity:.45}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:28px}
+.info-item{border:1px solid var(--line);border-radius:6px;padding:18px 18px;background:rgba(33,27,20,.015)}
+.info-label{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-bottom:8px}
+.info-value{font-family:var(--serif);font-weight:700;font-size:20px;color:var(--ink);line-height:1.4}
+.info-detail{font-size:12px;color:var(--paper-dim);margin-top:4px}
+.section-title{font-family:var(--serif);font-weight:700;font-size:22px;margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.section-title .num{font-family:var(--mono);font-size:13px;color:var(--ember);font-weight:700}
+.cards{display:flex;flex-direction:column;gap:12px;margin-bottom:28px}
+.card{display:flex;align-items:flex-start;gap:14px;padding:16px 18px;border-radius:6px;border:1px solid var(--line);background:rgba(33,27,20,.012)}
+.card-icon{flex-shrink:0;width:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:rgba(230,72,15,.08);font-size:18px}
+.card-body{flex:1}
+.card-title{font-family:var(--serif);font-weight:700;font-size:15px;margin-bottom:4px}
+.card-desc{font-size:13px;color:var(--paper-dim);line-height:1.65}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:28px}
+.split-col{display:flex;flex-direction:column;gap:10px}
+.split-head{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.split-head.before{color:var(--ink-3)}
+.split-head.after{color:var(--ember)}
+.split-item{font-size:13px;color:var(--paper-dim);line-height:1.6;padding-left:14px;position:relative}
+.split-item::before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:var(--ink-3)}
+.split-col:last-child .split-item::before{background:var(--ember)}
+.instructor{border:1px solid var(--line);border-radius:8px;padding:22px 24px;margin-bottom:28px;display:flex;align-items:center;gap:20px;background:rgba(33,27,20,.012)}
+.instructor-avatar{width:64px;height:64px;border-radius:50%;overflow:hidden;flex-shrink:0}
+.instructor-avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.instructor-info{flex:1}
+.instructor-name{font-family:var(--serif);font-weight:700;font-size:20px;margin-bottom:4px}
+.instructor-desc{font-size:13px;color:var(--paper-dim);line-height:1.65}
+.instructor-desc .hl{color:var(--ember);font-weight:500}
+.cta-section{margin-top:auto;display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:24px}
+.cta-text{font-family:var(--serif);font-weight:900;font-size:20px;line-height:1.4}
+.cta-text .highlight{color:var(--ember)}
+.cta-btn{font-family:var(--mono);font-size:13px;font-weight:500;background:var(--ember);color:var(--paper);padding:14px 28px;border-radius:3px;letter-spacing:.02em;white-space:nowrap}
+.footer{text-align:center;margin-top:20px;font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--paper-faint);text-transform:uppercase}
+.corner-tl,.corner-br{position:absolute;width:40px;height:40px;z-index:3}
+.corner-tl{top:24px;left:24px;border-top:2px solid var(--ember);border-left:2px solid var(--ember)}
+.corner-br{bottom:24px;right:24px;border-bottom:2px solid var(--amber);border-right:2px solid var(--amber)}
+</style>
+</head>
+<body>
+<div class="poster">
+  <div class="corner-tl"></div>
+  <div class="corner-br"></div>
+  <div class="poster-inner">
+    <div class="top-bar">
+      <span class="kicker">Offline Workshop · 2026</span>
+      <span class="brand"><span class="dot"></span>周猫咪</span>
+    </div>
+    <div class="tagline">
+      <span class="prompt">$</span>
+      <span>180 分钟，拆透中式养生个体的破圈路径</span>
+    </div>
+    <div class="hero">
+      <div class="hero-label">· 线下实战营 ·</div>
+      <h1><span>新中式养生</span><br><span>个体<span class="em">实战营</span></span></h1>
+      <p class="subtitle"><span>大健康中式养生个体训练营</span><br><span class="hl">如何用轻IP + 素人号 + 微投流</span><br><span>让客户找上门</span></p>
+    </div>
+    <div class="divider"></div>
+    <div class="info-grid">
+      <div class="info-item"><div class="info-label">Time</div><div class="info-value">6月16日</div><div class="info-detail">180 分钟 · 线下实战</div></div>
+      <div class="info-item"><div class="info-label">Theme</div><div class="info-value" style="color:var(--ember)">破圈</div><div class="info-detail">从0到1 打通获客闭环</div></div>
+    </div>
+    <div class="section-title"><span class="num">01</span> <span>你将带走什么</span></div>
+    <div class="cards">
+      <div class="card"><div class="card-icon">🎯</div><div class="card-body"><div class="card-title">轻IP打造方法</div><div class="card-desc">不需要百万粉丝，用轻量级个人IP精准锚定目标客户</div></div></div>
+      <div class="card"><div class="card-icon">📱</div><div class="card-body"><div class="card-title">素人号起号策略</div><div class="card-desc">零基础也能跑通的内容矩阵，低成本撬动精准流量</div></div></div>
+      <div class="card"><div class="card-icon">🔥</div><div class="card-body"><div class="card-title">微投流实操</div><div class="card-desc">小预算大回报，花最少的钱把内容推到对的人面前</div></div></div>
+    </div>
+    <div class="split">
+      <div class="split-col">
+        <div class="split-head before">· 你现在的困境</div>
+        <div class="split-item">有手艺有技术，但客户不知道你</div>
+        <div class="split-item">发了内容没人看，不知道怎么引流</div>
+        <div class="split-item">投流怕烧钱，不投又没量</div>
+      </div>
+      <div class="split-col">
+        <div class="split-head after">· 实战营之后</div>
+        <div class="split-item">一套可复制的获客 SOP</div>
+        <div class="split-item">轻IP + 素人号双轮驱动模型</div>
+        <div class="split-item">让客户主动找上门的完整链路</div>
+      </div>
+    </div>
+    <div class="instructor">
+      <div class="instructor-avatar"><img src="instructor.jpg" /></div>
+      <div class="instructor-info">
+        <div class="instructor-name">周猫咪</div>
+        <div class="instructor-desc"><span>大健康中式养生赛道实战操盘手</span><br><span>擅长<span class="hl">轻IP打造 + 素人号矩阵 + 微投流获客</span></span><br><span>用实战验证的方法论，帮你找到客户上门的路</span></div>
+      </div>
+    </div>
+    <div class="cta-section">
+      <div class="cta-text"><span>限额小班</span><br><span class="highlight">带着你最想破圈的那件事来</span></div>
+      <div class="cta-btn">立即报名 →</div>
+    </div>
+    <div class="footer">新中式养生个体实战营 · 2026</div>
+  </div>
+</div>
+</body>
+</html>
